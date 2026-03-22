@@ -1,0 +1,38 @@
+{
+  "wake_word": null,
+
+  "audio": {
+    "sample_rate": 16000,
+    "chunk_size": 1024
+  },
+  "vad": {
+    "energy_threshold": 200,
+    "speech_min_duration_ms": 300,
+    "silence_timeout_ms": 700,
+    "pre_buffer_ms": 500
+  },
+  "clap": {
+    "amplitude_threshold": 800,
+    "crest_factor_min": 5.0,
+    "min_gap_ms": 500
+  },
+  "whisper": {
+    "model_size": "tiny",
+    "language": "en"
+  },
+  "actions": {
+    "wake up": {
+      "1": { "type": "app", "target": "Terminal" }
+    },
+    "music": {
+      "0": { "type": "url", "target": "https://open.spotify.com" }
+    },
+    "work time": {
+      "2": [
+        { "type": "app", "target": "Opera" },
+        { "type": "app", "target": "Terminal" },
+        { "type": "app", "target": "Claude" }
+      ]
+    }
+  }
+}
